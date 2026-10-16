@@ -1,6 +1,6 @@
 name = "ForestOOB"
 uuid = "3c2c61eb-8689-4fba-b1e7-0e28753a671d"
-version = "0.1.0"
+version = "0.2.0"
 authors = ["Antonio Saragga Seabra"]
 
 [deps]

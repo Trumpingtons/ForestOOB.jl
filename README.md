@@ -21,6 +21,10 @@ importance(X, y, 2, 1, 500, Xoshiro(1))  # % increase in the out-of-bag error wh
 
 [Out-of-bag error and variable importance for random forests](vignette/ForestOOB.pdf)
 
+## License
+
+MIT (see [LICENSE](LICENSE)).
+
 ## Tests
 
 The tests compute the published tables below from their data and check every printed value, rounded to the digits printed:
