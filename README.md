@@ -19,7 +19,7 @@ importance(X, y, 2, 1, 500, Xoshiro(1))  # % increase in the out-of-bag error wh
 
 ## Vignette
 
-[Out-of-bag error and variable importance for random forests](vignette/ForestOOB.pdf)
+[Out-of-bag error and variable importance for random forests](vignette/ForestOOB.tex), its LaTeX source: Pollis compiles it in Help > Documentation > Package Vignettes.
 
 ## License
 
