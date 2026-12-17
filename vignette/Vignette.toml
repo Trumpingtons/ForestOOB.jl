@@ -1,9 +1,9 @@
-# The vignette of ForestOOB.jl, written by Pollis (Compose > New Methods > Package and Publish) and shown in
-# Help > Documentation > Vignettes once the package is installed.
+# The vignette of ForestOOB.jl, written by Pollis (Package and Publish, on the page of an article method) and shown in
+# Help > Documentation > Package Vignettes once the package is installed.
 
 article = "https://doi.org/10.1023/A:1010933404324"
 author = "Antonio Saragga Seabra"
-citation = "Breiman, L. (2001). Random forests. Machine Learning 45(1), 5-32."
+citation = "Breiman, L. (2001). Random Forests. Machine Learning 45(1), 5-32."
 description = "Breiman's Forest-RI with its out-of-bag error, the error of its single trees, and permutation importance, tested on his published errors for 19 data sets and on the forests grown on the inputs his importance picked out."
 license = "MIT"
 method = "Out-of-bag error and variable importance for random forests"
@@ -12,4 +12,4 @@ repository = "https://github.com/Trumpingtons/ForestOOB.jl"
 source = "ForestOOB.tex"
 title = "Out-of-bag error and variable importance for random forests"
 topic = "Random Forests"
-version = "0.2.0"
+version = "0.2.1"

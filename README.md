@@ -4,7 +4,7 @@ Out-of-bag error and variable importance for random forests.
 
 Breiman's Forest-RI with its out-of-bag error, the error of its single trees, and permutation importance, tested on his published errors for 19 data sets and on the forests grown on the inputs his importance picked out.
 
-Article: Breiman, L. (2001). Random forests. Machine Learning 45(1), 5-32. [doi:10.1023/A:1010933404324](https://doi.org/10.1023/A:1010933404324)
+Article: Breiman, L. (2001). Random Forests. Machine Learning 45(1), 5-32. [doi:10.1023/A:1010933404324](https://doi.org/10.1023/A:1010933404324)
 
 ## Usage
 
